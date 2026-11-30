@@ -44,6 +44,13 @@
 
 ---
 
+# 🤝 Team Projects
+
+* 📰 **[Portal de Notícias](https://github.com/01EmComp/portal-noticias)** → portal de notícias online e responsivo para a comunidade de Rio Pomba, feito em React com Vite, com Scrum e fluxo de branches e PRs no GitHub
+* 🍽️ **Projeto Varandão** → *em desenvolvimento*: sistema de gestão para restaurante com dashboard, cardápio, estoque e comandas, em Next.js, Node.js e Firebase (repositório privado)
+
+---
+
 # ⚙️ Technologies
 
 <div align="center">
